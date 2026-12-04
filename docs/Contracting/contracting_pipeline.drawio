@@ -1,0 +1,40 @@
+<mxfile host="65bd71144e">
+    <diagram id="iltXNMJw6P-ZgTgW9-7D" name="Página-1">
+        <mxGraphModel dx="565" dy="275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;gradientColor=#FFFFFF;gradientDirection=north;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="10" y="40" width="170" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;gradientColor=#FFFFFF;gradientDirection=north;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="40" width="170" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;gradientColor=#FFFFFF;gradientDirection=north;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="40" width="180" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;gradientColor=#FFFFFF;gradientDirection=north;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="40" width="170" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;gradientColor=#FFFFFF;gradientDirection=north;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="660" y="40" width="120" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="&lt;div&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Search for bids in&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- SAM.gov&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- unisonglobal.com&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;-bidnetdirect.com&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontColor=#000000;" parent="1" vertex="1">
+                    <mxGeometry x="35" y="75" width="120" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;If there are new bids, inform through the wsp group and complete the search engine table &lt;font color=&quot;#c91818&quot;&gt;*&lt;/font&gt;.&lt;/span&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontColor=#000000;" parent="1" vertex="1">
+                    <mxGeometry x="195" y="75" width="135" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;If there are new bids, upload them to Copper and complete them with the folders created for this bid.&lt;/span&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontColor=#000000;" parent="1" vertex="1">
+                    <mxGeometry x="352.5" y="75" width="147.5" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;If there are no new bids, the following must also be reported&lt;/span&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontColor=#000000;" parent="1" vertex="1">
+                    <mxGeometry x="530" y="87.5" width="110" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;END&lt;br&gt;&lt;br&gt;&lt;/span&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=15;fontColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="705" y="96.25" width="30" height="37.5" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

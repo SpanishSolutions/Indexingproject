@@ -1,0 +1,114 @@
+<mxfile host="65bd71144e">
+    <diagram id="D5jH96muboULeh4QRwIt" name="Page-1">
+        <mxGraphModel dx="777" dy="549" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="3" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="50" width="240" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="&lt;b&gt;1. Strategic Planning&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="65" y="10" width="130" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Develop and execute the company's strategic plan in alignment with the overall business objectives.&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;7:1-7:61&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Set key performance indicators (KPIs) and monitor progress.&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;8:1-9:0&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Conduct market analysis and identify new business opportunities.&lt;/font&gt;&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="65" width="200" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="250" y="50" width="220" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="&lt;b&gt;2. Operations Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="276.25" y="10" width="167.5" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Oversee day-to-day operations, ensuring efficiency and productivity.&lt;/span&gt;&lt;br&gt;&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;12:1-12:71&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Optimize processes and workflows to reduce costs and improve quality.&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;13:1-14:0&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Implement new technologies and systems to improve operational efficiency.&lt;/font&gt;&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="280" y="65" width="180" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="459" y="50" width="240" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Develop and manage the company's budget.&lt;/span&gt;&lt;br&gt;&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;17:1-17:67&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Monitor financial performance and identify areas for improvement.&lt;/font&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;18:1-19:0&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;Ensure compliance with financial regulations.&lt;/font&gt;&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="489" y="65" width="191" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="&lt;b&gt;3. Financial Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="495.25" y="10" width="167.5" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="" style="curved=1;endArrow=classic;html=1;strokeWidth=3;fillColor=#76608a;strokeColor=#432D57;entryX=0.168;entryY=0.012;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="9" target="14">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="720" y="140" as="sourcePoint"/>
+                        <mxPoint x="70" y="290" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="830" y="260"/>
+                            <mxPoint x="290" y="240"/>
+                            <mxPoint x="210" y="240"/>
+                            <mxPoint x="130" y="230"/>
+                            <mxPoint x="70" y="250"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="14" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="10" y="300" width="240" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="&lt;b&gt;4. People Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="270" width="140" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Build and lead high-performing teams.&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;22:1-22:53&quot;&gt;Develop and implement talent management strategies.&lt;/li&gt;&lt;li data-sourcepos=&quot;23:1-24:0&quot;&gt;Foster a positive and inclusive company culture.&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="30" y="317.5" width="200" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="240" y="300" width="240" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="&lt;b&gt;5. Customer Relationship Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="250" y="270" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Ensure customer satisfaction and loyalty.&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;27:1-27:59&quot;&gt;Implement customer relationship management (CRM) systems.&lt;/li&gt;&lt;li data-sourcepos=&quot;28:1-28:32&quot;&gt;Handle customer complaints and resolve issues promptly.&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="260" y="312.5" width="200" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="470" y="300" width="240" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Identify and assess potential risks to the business.&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;32:1-32:51&quot;&gt;Develop and implement risk mitigation strategies.&lt;/li&gt;&lt;li data-sourcepos=&quot;33:1-34:0&quot;&gt;Ensure business continuity planning.&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="492.25" y="314.5" width="200" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="&lt;b&gt;6. Risk Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="470" y="270" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="curved=1;endArrow=classic;html=1;strokeWidth=3;fillColor=#fa6800;strokeColor=#C73500;entryX=0.168;entryY=0.012;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="20">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="713.68" y="380" as="sourcePoint"/>
+                        <mxPoint x="65.00000000000006" y="546.68" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="844.68" y="505"/>
+                            <mxPoint x="304.68" y="485"/>
+                            <mxPoint x="224.68" y="485"/>
+                            <mxPoint x="144.68" y="475"/>
+                            <mxPoint x="84.68" y="495"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="24" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="10" y="550" width="240" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Drive innovation and continuous improvement.&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;37:1-37:41&quot;&gt;Lead organizational change initiatives.&lt;/li&gt;&lt;li data-sourcepos=&quot;38:1-39:0&quot;&gt;Encourage a culture of experimentation and learning.&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="30" y="562.5" width="200" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" value="&lt;b&gt;7. Innovation and Change Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="90" y="520" width="140" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="240" y="550" width="240" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="&lt;b&gt;8. Stakeholder Management&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="270" y="520" width="170" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" value="&lt;li data-sourcepos=&quot;6:1-6:101&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Build and maintain relationships with key stakeholders, including investors, board members, and partners.&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li data-sourcepos=&quot;42:1-43:0&quot;&gt;Represent the company at industry events and conferences.&lt;/li&gt;" style="text;strokeColor=none;align=left;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="255" y="562.5" width="200" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="470" y="550" width="70" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="&lt;b&gt;E&lt;br&gt;N&lt;br&gt;D&lt;br&gt;&lt;/b&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="492.25" y="605" width="30" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
